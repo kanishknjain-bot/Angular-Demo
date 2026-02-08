@@ -1,0 +1,9 @@
+<app-onpush-demo [data]="data"></app-onpush-demo>
+<button (click)="updateData()">Update Message</button>
+<hr>
+<div>
+    <label>Enter amount : </label>
+    <input type = "number" name ="amount" [(ngModel)] = "amount"/>
+    <p style = "color: red;">{{error}}</p>
+</div>
+<button (click) = "doPayment()">Proceed to Payment</button>

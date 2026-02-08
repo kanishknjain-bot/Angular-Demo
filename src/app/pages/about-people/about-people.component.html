@@ -1,0 +1,5 @@
+<p>about-people works!</p>
+<p *ngFor="let name of nameList">
+    <a [routerLink] = "name" [queryParams]="{firstName : name, lastName : 'No Last name'}">
+        {{name}} details</a>
+</p>

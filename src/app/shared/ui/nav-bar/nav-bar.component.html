@@ -1,0 +1,6 @@
+<a routerLink="/home">Home</a> | 
+<a routerLink="/about">About</a> |
+<a routerLink="/contact">Contact</a> |
+<a routerLink="/dashboard">Dashboard</a> |
+<button *ngIf="!isLoggedIn" (click)="handleLogIn()">LogIn</button> | 
+<button *ngIf="isLoggedIn" (click)="handleLogOut()">LogOut</button>

@@ -1,0 +1,18 @@
+<h2>Contact Form</h2>
+<form [formGroup]="contactForm" (ngSubmit)="handleSubmit()">
+    <div>
+        <label>Name</label>
+        <input type="text" formControlName="name" placeholder="Enter your name"/>
+    </div>
+    <div>
+        <label>Age</label>
+        <input type="number" formControlName="age" placeholder="Enter your age"/>
+    </div>
+    <div>
+        <label>Message</label>
+        <textarea formControlName="message" placeholder="Enter your message"></textarea>
+    </div>
+    <div>
+        <button type="submit">Submit</button>
+    </div>
+</form>
